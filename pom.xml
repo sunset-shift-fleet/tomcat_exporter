@@ -44,8 +44,8 @@
         <org.apache.tomcat.version>9.0.58</org.apache.tomcat.version>
         <io.prometheus.simpleclient.version>0.15.0</io.prometheus.simpleclient.version>
         <junit.version>4.13.1</junit.version>
-        <maven.compiler.source>1.8</maven.compiler.source>
-        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
     </properties>
 
     <distributionManagement>
